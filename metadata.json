@@ -1,0 +1,6 @@
+{
+  "name": "The Brick Lot Nº01",
+  "description": "A highly polished, satirical single-page luxury e-commerce site selling a fired-clay brick as a private auction lot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
